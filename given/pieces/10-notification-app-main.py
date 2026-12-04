@@ -83,7 +83,6 @@ async def main() -> None:
     finally:
         await consumer.stop()
         await producer.stop()
-        await redis.aclose()
 
 
 if __name__ == "__main__":
